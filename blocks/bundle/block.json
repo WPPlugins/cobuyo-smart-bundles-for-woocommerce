@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "cobuyo/bundle",
+	"title": "Cobuyo Bundle",
+	"category": "woocommerce",
+	"icon": "cart",
+	"description": "Frequently bought together box with one-click add to cart and bundle discount.",
+	"keywords": [ "bundle", "frequently bought together", "upsell", "cross-sell" ],
+	"textdomain": "cobuyo-smart-bundles-for-woocommerce",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"title": { "type": "string", "default": "" },
+		"layout": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "cobuyo-block-editor"
+}

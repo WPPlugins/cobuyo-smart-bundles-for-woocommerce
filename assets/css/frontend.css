@@ -1,0 +1,513 @@
+/**
+ * Cobuyo – storefront styles
+ *
+ * 01. Box
+ * 02. Header and offer
+ * 03. Cards layout (images with plus signs)
+ * 04. Items
+ * 05. Checkbox
+ * 06. Summary and button
+ * 07. List layout
+ * 08. Cart suggestions
+ * 09. Narrow spaces and phones
+ *
+ * Colors follow --cobuyo-accent (set in Settings). Fonts and base colors
+ * come from the theme. Logical properties give RTL support.
+ */
+
+
+/* ==========================================================================
+   01. Box
+   ========================================================================== */
+
+.cobuyo {
+	--cobuyo-accent: #0f766e;
+	--cobuyo-border: rgba(0, 0, 0, 0.1);
+	--cobuyo-soft: rgba(15, 118, 110, 0.08);
+	--cobuyo-radius: 14px;
+
+	container-type: inline-size;
+	clear: both;
+	margin-block: 2em;
+	padding: 1.5em;
+	border: 1px solid var(--cobuyo-border);
+	border-radius: var(--cobuyo-radius);
+	background: #fff;
+	color: inherit;
+	box-sizing: border-box;
+}
+
+/* Soft tint of the accent color in browsers that support color-mix() */
+@supports (background: color-mix(in srgb, red 8%, transparent)) {
+	.cobuyo {
+		--cobuyo-soft: color-mix(in srgb, var(--cobuyo-accent) 8%, transparent);
+	}
+}
+
+.cobuyo *,
+.cobuyo *::before,
+.cobuyo *::after {
+	box-sizing: border-box;
+}
+
+.cobuyo .cobuyo-icon {
+	display: inline-block;
+	flex: none;
+	vertical-align: middle;
+}
+
+.cobuyo.is-loading {
+	cursor: progress;
+}
+
+
+/* ==========================================================================
+   02. Header and offer
+   ========================================================================== */
+
+.cobuyo__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.6em 1em;
+	margin-block-end: 1.25em;
+}
+
+.cobuyo .cobuyo__title {
+	margin: 0;
+	font-size: 1.25em;
+	line-height: 1.3;
+}
+
+.cobuyo__offer {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	padding: 0.35em 0.8em;
+	border-radius: 999px;
+	background: var(--cobuyo-soft);
+	color: var(--cobuyo-accent);
+	font-size: 0.85em;
+	font-weight: 600;
+}
+
+
+/* ==========================================================================
+   03. Cards layout (images with plus signs)
+   ========================================================================== */
+
+.cobuyo__visual {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.6em;
+	margin-block-end: 1.25em;
+}
+
+.cobuyo__thumb {
+	display: block;
+	width: 110px;
+	aspect-ratio: 1;
+	overflow: hidden;
+	border: 1px solid var(--cobuyo-border);
+	border-radius: 12px;
+	background: #f6f7f7;
+	transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.cobuyo__thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	object-fit: cover;
+}
+
+.cobuyo__thumb.is-off {
+	opacity: 0.35;
+	filter: grayscale(1);
+}
+
+.cobuyo__plus {
+	display: inline-grid;
+	place-items: center;
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	background: var(--cobuyo-soft);
+	color: var(--cobuyo-accent);
+}
+
+
+/* ==========================================================================
+   04. Items
+   ========================================================================== */
+
+.cobuyo__body {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(220px, 280px);
+	gap: 1.5em;
+	align-items: start;
+}
+
+.cobuyo .cobuyo__items {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.cobuyo-item {
+	display: flex;
+	align-items: center;
+	gap: 0.75em;
+	margin: 0;
+	padding-block: 0.6em;
+	border-block-end: 1px dashed var(--cobuyo-border);
+	transition: opacity 0.2s ease;
+}
+
+.cobuyo-item:last-child {
+	border-block-end: 0;
+}
+
+.cobuyo-item.is-off {
+	opacity: 0.55;
+}
+
+.cobuyo-item__info {
+	flex: 1;
+	min-width: 0;
+}
+
+.cobuyo-item__badge {
+	display: inline-block;
+	margin-inline-end: 0.4em;
+	padding: 0.1em 0.5em;
+	border-radius: 4px;
+	background: var(--cobuyo-soft);
+	color: var(--cobuyo-accent);
+	font-size: 0.75em;
+	font-weight: 600;
+	vertical-align: middle;
+}
+
+.cobuyo .cobuyo-item__name {
+	color: inherit;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.cobuyo .cobuyo-item__name:hover {
+	color: var(--cobuyo-accent);
+	text-decoration: underline;
+}
+
+.cobuyo .cobuyo-item__variation {
+	display: block;
+	max-width: 100%;
+	margin-block-start: 0.35em;
+	padding: 0.3em 0.5em;
+	border: 1px solid var(--cobuyo-border);
+	border-radius: 6px;
+	background: #fff;
+	font-size: 0.85em;
+}
+
+.cobuyo-item__price {
+	flex: none;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.cobuyo-item__price del {
+	opacity: 0.6;
+	font-weight: 400;
+}
+
+
+/* ==========================================================================
+   05. Checkbox
+   ========================================================================== */
+
+.cobuyo-item__check {
+	position: relative;
+	flex: none;
+	margin: 0;
+	cursor: pointer;
+}
+
+.cobuyo-item__check input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	opacity: 0;
+	cursor: pointer;
+}
+
+.cobuyo-item__box {
+	display: grid;
+	place-items: center;
+	width: 22px;
+	height: 22px;
+	border: 2px solid var(--cobuyo-border);
+	border-radius: 6px;
+	color: transparent;
+	transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.cobuyo-item__check input:checked + .cobuyo-item__box {
+	border-color: var(--cobuyo-accent);
+	background: var(--cobuyo-accent);
+	color: #fff;
+}
+
+.cobuyo-item__check input:focus-visible + .cobuyo-item__box {
+	outline: 2px solid var(--cobuyo-accent);
+	outline-offset: 2px;
+}
+
+
+/* ==========================================================================
+   06. Summary and button
+   ========================================================================== */
+
+.cobuyo__summary {
+	display: flex;
+	flex-direction: column;
+	gap: 0.6em;
+	padding: 1.1em;
+	border-radius: 12px;
+	background: var(--cobuyo-soft);
+}
+
+.cobuyo__total {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.4em;
+}
+
+.cobuyo__total-label {
+	width: 100%;
+	font-size: 0.9em;
+	opacity: 0.75;
+}
+
+.cobuyo__old {
+	opacity: 0.55;
+}
+
+.cobuyo__new {
+	font-size: 1.5em;
+	line-height: 1.2;
+}
+
+.cobuyo__save {
+	align-self: flex-start;
+	padding: 0.25em 0.7em;
+	border-radius: 999px;
+	background: var(--cobuyo-accent);
+	color: #fff;
+	font-size: 0.8em;
+	font-weight: 600;
+}
+
+.cobuyo__save[hidden],
+.cobuyo__old[hidden] {
+	display: none;
+}
+
+.cobuyo .cobuyo__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5em;
+	width: 100%;
+	margin: 0.3em 0 0;
+	padding: 0.85em 1.2em;
+	border: 0;
+	border-radius: 10px;
+	background: var(--cobuyo-accent);
+	color: #fff;
+	font-weight: 600;
+	line-height: 1.2;
+	cursor: pointer;
+	transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.cobuyo .cobuyo__button:hover {
+	background: var(--cobuyo-accent);
+	color: #fff;
+	filter: brightness(1.08);
+}
+
+.cobuyo .cobuyo__button:active {
+	transform: translateY(1px);
+}
+
+.cobuyo .cobuyo__button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.cobuyo__message {
+	margin: 0;
+	font-size: 0.9em;
+}
+
+.cobuyo__message:empty {
+	display: none;
+}
+
+.cobuyo__message a {
+	color: var(--cobuyo-accent);
+	font-weight: 600;
+}
+
+.cobuyo__message.is-error {
+	color: #b32d2e;
+}
+
+
+/* ==========================================================================
+   07. List layout
+   ========================================================================== */
+
+.cobuyo-item__image {
+	flex: none;
+	width: 56px;
+	aspect-ratio: 1;
+	overflow: hidden;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.cobuyo-item__image img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	margin: 0;
+	object-fit: cover;
+}
+
+.cobuyo--list .cobuyo__body {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+
+/* ==========================================================================
+   08. Cart suggestions
+   ========================================================================== */
+
+.cobuyo-cart {
+	--cobuyo-accent: #0f766e;
+	--cobuyo-border: rgba(0, 0, 0, 0.1);
+
+	clear: both;
+	margin-block: 2em;
+}
+
+.cobuyo-cart .cobuyo-cart__title {
+	margin: 0 0 0.8em;
+	font-size: 1.2em;
+}
+
+.cobuyo-cart .cobuyo-cart__list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+	gap: 1em;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.cobuyo-cart__item {
+	display: flex;
+	flex-direction: column;
+	gap: 0.4em;
+	margin: 0;
+	padding: 0.8em;
+	border: 1px solid var(--cobuyo-border);
+	border-radius: 12px;
+}
+
+.cobuyo-cart__image img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1;
+	margin: 0;
+	border-radius: 8px;
+	object-fit: cover;
+}
+
+.cobuyo-cart .cobuyo-cart__name {
+	color: inherit;
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.cobuyo-cart__price {
+	font-weight: 600;
+}
+
+.cobuyo-cart .cobuyo-cart__add {
+	display: inline-flex;
+	padding: 0.6em 1em;
+	border: 0;
+	font-size: 0.9em;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+	align-items: center;
+	justify-content: center;
+	gap: 0.3em;
+	margin-block-start: auto;
+	border-radius: 8px;
+	background: var(--cobuyo-accent);
+	color: #fff;
+	text-align: center;
+}
+
+.cobuyo-cart .cobuyo-cart__add.is-loading {
+	opacity: 0.6;
+}
+
+
+/* ==========================================================================
+   09. Narrow spaces and phones
+   ========================================================================== */
+
+/* The box looks at its own width, so it also fits narrow theme columns. */
+@container (max-width: 640px) {
+	.cobuyo__body {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.cobuyo__thumb {
+		width: 84px;
+	}
+}
+
+@container (max-width: 420px) {
+	.cobuyo__thumb {
+		width: 64px;
+	}
+
+	.cobuyo__plus {
+		width: 22px;
+		height: 22px;
+	}
+}
+
+@media (max-width: 768px) {
+	.cobuyo {
+		padding: 1.1em;
+	}
+
+	.cobuyo__body {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

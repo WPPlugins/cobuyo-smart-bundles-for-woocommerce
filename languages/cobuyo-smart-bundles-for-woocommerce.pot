@@ -1,0 +1,758 @@
+# Copyright (C) 2026 Cobuyo
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Cobuyo 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cobuyo-smart-bundles-for-woocommerce/\n"
+"POT-Creation-Date: 2026-12-24 00:53+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Domain: cobuyo-smart-bundles-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+msgid "Cobuyo Smart Bundles for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+msgid "Shows \"Frequently bought together\" bundles on product pages, learns pairs from your real orders, adds every item to the cart in one click, gives bundle discounts and reports the revenue it brings."
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:111
+msgid "Adding…"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:112
+msgid "Added to your cart."
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:113
+msgid "View cart"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:114 includes/class-cobuyo-frontend.php:696
+msgid "Could not add to cart. Please try again."
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:115 includes/class-cobuyo-frontend.php:647
+msgid "Select at least one item."
+msgstr ""
+
+#. translators: %s: amount saved.
+#: includes/class-cobuyo-frontend.php:117
+#, php-format
+msgid "You save %s"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:314
+msgid "Cobuyo shows the bundle of the product on the product page. Pick a product in the block settings to preview it here."
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:433
+msgid "This item"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-cobuyo-frontend.php:439
+#, php-format
+msgid "Options for %s"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:455
+msgid "Total price:"
+msgstr ""
+
+#. translators: %s: discount, e.g. 10% or $5.
+#: includes/class-cobuyo-frontend.php:524
+#, php-format
+msgid "Buy together, save %s"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:590
+msgid "Add"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:593
+msgid "Select options"
+msgstr ""
+
+#: includes/class-cobuyo-frontend.php:636
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:102
+msgid "Show bundles"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:103
+msgid "Show the \"Frequently bought together\" box on product pages."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:108
+msgid "Position"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:109
+msgid "Where the box appears on the product page. The Cobuyo block and [cobuyo_bundle] shortcode always work."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:111
+msgid "Below the \"Add to cart\" button"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:112
+msgid "Below the product summary (above the tabs)"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:113
+msgid "Above related products"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:114
+msgid "In its own product tab"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:115
+msgid "Only where I add the block or shortcode"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:121 assets/js/block.js:50
+msgid "Layout"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:122
+msgid "Cards show product images side by side with plus signs. List is compact and fits narrow columns."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:124 assets/js/block.js:54
+msgid "Cards with plus signs"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:125 assets/js/block.js:55
+msgid "Compact list"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:133
+msgid "Products to suggest"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:134
+msgid "How many extra products the bundle shows, not counting the product itself."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:139
+msgid "Include this product"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:140
+msgid "Show the product being viewed as the first item (\"This item\")."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:145
+msgid "Tick all items"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:146
+msgid "Every item starts selected. Shoppers can untick what they do not want."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:150
+msgid "Frequently bought together"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:151 assets/js/block.js:42
+msgid "Title"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:152
+msgid "Heading of the bundle box."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:156
+msgid "Add {count} to cart"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:157
+msgid "Button text"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:158
+msgid "{count} is replaced with the number of selected items."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:163
+msgid "Accent color"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:164
+msgid "Used for the button, checkboxes and savings badge."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:171
+msgid "Learn from orders"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:172
+msgid "Suggest products that customers really bought together. Every new paid order updates the pairs automatically."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:179
+msgid "Minimum orders together"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:180
+msgid "Two products are paired only after they were bought together in at least this many orders."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:187
+msgid "Order history (days)"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:188
+msgid "How far back \"Rebuild from orders\" looks in Tools."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:193
+msgid "When there is not enough data"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:194
+msgid "New stores have few orders. Fill the empty places with these products."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:196
+msgid "Cross-sells and upsells, then best sellers of the same category"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:197
+msgid "Best sellers of the same category"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:198
+msgid "Nothing (only manual and learned bundles)"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:204
+msgid "Skip unavailable products"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:205
+msgid "Never suggest products that are out of stock or cannot be bought."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:212 includes/class-cobuyo-settings.php:243 includes/class-cobuyo-product-meta.php:130
+msgid "Bundle discount"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:213
+msgid "Give a discount when products are bought together from the bundle box."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:218
+msgid "Discount type"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:219
+msgid "Percentage of the bundle price, or a fixed amount off each bundle."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:221
+#, php-format
+msgid "Percentage (%)"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:222
+msgid "Fixed amount per bundle"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:230
+msgid "Discount"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:231
+#, php-format
+msgid "For example 10 = 10% off, or 10 off in your store currency. Each product can use its own value."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:238
+msgid "Items needed"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:239
+msgid "The discount applies when at least this many items from one bundle are in the cart."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:244
+msgid "Discount label"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:245
+msgid "Name of the discount line in the cart, checkout and order."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:250
+msgid "Show savings"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:251
+msgid "Show the old total and \"You save\" in the bundle box."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:258
+msgid "Cart suggestions"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:259
+msgid "Below the cart, suggest products that go with what is already in the cart."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:263
+msgid "Complete your order"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:264
+msgid "Cart title"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:265
+msgid "Heading of the suggestions under the cart."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:272
+msgid "Cart suggestions to show"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:273
+msgid "How many products appear under the cart."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:280
+msgid "Collect analytics"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:281
+msgid "Count bundle views, add-to-carts and revenue. No personal data is stored."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:286
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:287
+msgid "Remove settings, pairs and analytics when the plugin is deleted."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:340 includes/class-cobuyo-settings.php:341
+msgid "Cobuyo Bundles"
+msgstr ""
+
+#. translators: %d: number of orders read so far.
+#: includes/class-cobuyo-settings.php:372
+#, php-format
+msgid "Reading orders… %d done"
+msgstr ""
+
+#. translators: 1: orders read, 2: product pairs found.
+#: includes/class-cobuyo-settings.php:374
+#, php-format
+msgid "Done. %1$d orders read, %2$d product pairs found."
+msgstr ""
+
+#. translators: 1: orders read, 2: product pairs found.
+#: includes/class-cobuyo-settings.php:375
+msgid "Something went wrong. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:390 includes/class-cobuyo-settings.php:427
+msgid "Settings"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:418
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:428
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:429
+msgid "Tools"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:437
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:438
+msgid "Analytics deleted."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:439
+msgid "Bundle cache cleared. Product pages now show fresh bundles."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:448
+msgid "Cobuyo – Frequently Bought Together"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:449
+msgid "Smart bundles that learn from your orders and grow every cart."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:461
+msgid "Cobuyo sections"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:503
+msgid "Product Page"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:504
+msgid "Which Products"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:505
+msgid "Bundle Discount"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:506
+msgid "Cart Suggestions"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:507
+msgid "Data"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:511
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:520
+msgid "How bundles are chosen"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:524
+msgid "Products you pick by hand on the product edit screen (Product data → Cobuyo)."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:525
+msgid "Products customers really bought together, learned from paid orders."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:526
+msgid "Cross-sells, upsells and best sellers of the same category fill any empty place."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:529
+msgid "Existing store? Open Tools and click \"Rebuild from orders\" once to learn from your past orders."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:535
+msgid "Show it anywhere"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:539
+msgid "Block editor: add the \"Cobuyo Bundle\" block."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:540
+msgid "Shortcode on a product page:"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:541
+msgid "Shortcode for any product:"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:677 includes/class-cobuyo-settings.php:835
+msgid "Bundle views"
+msgstr ""
+
+#. translators: %s: percentage of views that led to an add to cart.
+#: includes/class-cobuyo-settings.php:679
+msgid "Bundles added to cart"
+msgstr ""
+
+#. translators: %s: percentage of views that led to an add to cart.
+#: includes/class-cobuyo-settings.php:679
+#, php-format
+msgid "%s%% of views"
+msgstr ""
+
+#. translators: %s: number of items.
+#: includes/class-cobuyo-settings.php:681
+msgid "Orders with bundles"
+msgstr ""
+
+#. translators: %s: number of items.
+#: includes/class-cobuyo-settings.php:681
+#, php-format
+msgid "%s items sold"
+msgstr ""
+
+#. translators: %s: number of items.
+#: includes/class-cobuyo-settings.php:682
+msgid "Revenue from bundles"
+msgstr ""
+
+#. translators: %s: number of items.
+#: includes/class-cobuyo-settings.php:683
+msgid "Discount given"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:687
+msgid "Period"
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/class-cobuyo-settings.php:703
+#, php-format
+msgid "%d days"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:727
+msgid "Export CSV"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:733
+msgid "Analytics is turned off in Settings, so no new data is collected."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:754
+msgid "Views and add-to-carts per day"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:763
+msgid "Top bundles"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:764
+msgid "Product pages whose bundle was added to the cart most often."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:765 includes/class-cobuyo-settings.php:772 includes/class-cobuyo-settings.php:1007
+msgid "Product"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:765
+msgid "Views"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:765
+msgid "Added"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:770
+msgid "Most added products"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:771
+msgid "Suggested products that shoppers added from bundles."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:772
+msgid "Times added"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:782
+msgid "Delete all Cobuyo analytics? This cannot be undone."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:784
+msgid "Delete all analytics"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:811
+msgid "Daily views and add-to-carts"
+msgstr ""
+
+#. translators: 1: date, 2: views, 3: add-to-carts.
+#: includes/class-cobuyo-settings.php:823
+#, php-format
+msgid "%1$s: %2$d views, %3$d added"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:836
+msgid "Added to cart"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:857
+msgid "No data yet."
+msgstr ""
+
+#. translators: %d: product ID.
+#: includes/class-cobuyo-settings.php:900
+#, php-format
+msgid "Deleted product #%d"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:927 includes/class-cobuyo-settings.php:943
+msgid "Rebuild from orders"
+msgstr ""
+
+#. translators: %d: number of days.
+#: includes/class-cobuyo-settings.php:935
+#, php-format
+msgid "Reads your paid orders from the last %d days and learns which products are bought together. New orders are added automatically, so you only need this once, or after changing the order history setting."
+msgstr ""
+
+#. translators: 1: date, 2: number of orders.
+#: includes/class-cobuyo-settings.php:950
+#, php-format
+msgid "Last rebuild: %1$s (%2$d orders)."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:965
+msgid "product pairs learned"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:969
+msgid "products with learned bundles"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:978
+msgid "Bundle cache"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:981
+msgid "Bundles are cached for 12 hours so product pages stay fast. The cache clears itself when you save settings or a product. Clear it by hand if a bundle looks out of date."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:986
+msgid "Clear bundle cache"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:996
+msgid "Strongest learned pairs"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:1002
+msgid "No pairs yet. Click \"Rebuild from orders\", or wait for new orders."
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:1008
+msgid "Bought together with"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:1009
+msgid "Orders"
+msgstr ""
+
+#: includes/class-cobuyo-settings.php:1039 includes/class-cobuyo-settings.php:1149 includes/class-cobuyo-settings.php:1182
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-cobuyo-cart.php:136 includes/class-cobuyo-product-meta.php:98 assets/js/block.js:31
+msgid "Bundle"
+msgstr ""
+
+#. translators: %s: main product name.
+#: includes/class-cobuyo-cart.php:138
+#, php-format
+msgid "%s set"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:48
+msgid "Cobuyo bundle"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:101
+msgid "Automatic (my picks first, then learned)"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:102
+msgid "Only the products I pick below"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:103
+msgid "Do not show a bundle for this product"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:106
+msgid "Choose how Cobuyo builds the \"Frequently bought together\" box for this product."
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:112
+msgid "Bundle products"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:113
+msgid "Search for a product…"
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:121
+msgid "These products are shown first, in this order. Pick whole products, not single variations."
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:140
+msgid "Percentage off when bought together from this product page. Leave empty to use the value from Cobuyo settings."
+msgstr ""
+
+#: includes/class-cobuyo-product-meta.php:141
+msgid "Amount off each bundle bought from this product page. Leave empty to use the value from Cobuyo settings."
+msgstr ""
+
+#. translators: %s: link to the settings page.
+#: includes/class-cobuyo-product-meta.php:151
+#, php-format
+msgid "Layout, discount type and everything else: %s."
+msgstr ""
+
+#. translators: %s: link to the settings page.
+#: includes/class-cobuyo-product-meta.php:152
+msgid "Cobuyo settings"
+msgstr ""
+
+#: includes/class-cobuyo-plugin.php:243
+msgid "Cobuyo needs WooCommerce. Please install and activate WooCommerce to show bundles."
+msgstr ""
+
+#: assets/js/block.js:33
+msgid "Product ID"
+msgstr ""
+
+#: assets/js/block.js:34
+msgid "Leave empty on product pages and templates to use the current product."
+msgstr ""
+
+#: assets/js/block.js:43
+msgid "Leave empty to use the title from Cobuyo settings."
+msgstr ""
+
+#: assets/js/block.js:53
+msgid "From Cobuyo settings"
+msgstr ""
+
+#: blocks/bundle/block.json
+msgctxt "block title"
+msgid "Cobuyo Bundle"
+msgstr ""
+
+#: blocks/bundle/block.json
+msgctxt "block description"
+msgid "Frequently bought together box with one-click add to cart and bundle discount."
+msgstr ""
+
+#: blocks/bundle/block.json
+msgctxt "block keyword"
+msgid "bundle"
+msgstr ""
+
+#: blocks/bundle/block.json
+msgctxt "block keyword"
+msgid "frequently bought together"
+msgstr ""
+
+#: blocks/bundle/block.json
+msgctxt "block keyword"
+msgid "upsell"
+msgstr ""
+
+#: blocks/bundle/block.json
+msgctxt "block keyword"
+msgid "cross-sell"
+msgstr ""
+
